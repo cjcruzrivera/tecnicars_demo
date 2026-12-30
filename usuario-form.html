@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEMO - Usuario</title>
+<link rel="shortcut icon" href="assets/images/tecnicars.ico">
+<link rel="stylesheet" href="assets/css/fontawesome-free/css/all.min.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.datatables.net/1.11.4/css/jquery.dataTables.css">
+</head><body data-nav>
+<div class="container pt-5" style="max-width:1317px"><div class="pt-3"><div class="row"><div class="col-md-8 offset-md-2"><div class="card mb-4"><div class="card-header"><h4 id="titulo">Crear Usuario</h4></div><div class="card-body"><form data-ok="Usuario" data-back="usuarios.html"><div class="form-group"><label for="username">Usuario</label><input type="text" class="form-control" id="username" required></div><div class="form-group"><label for="password">Contraseña</label><input type="password" class="form-control" id="password" required minlength="8"></div><div class="form-group"><label for="fullname">Nombre Completo</label><input type="text" class="form-control" id="fullname" required></div><div class="form-group"><label for="role">Rol</label><select class="form-control" id="role" required><option value="">Seleccione un rol</option><option value="admin">Administrador</option><option value="operario">Operario</option></select></div><div class="mt-4"><button type="submit" class="btn btn-primary">Guardar</button> <a href="usuarios.html" class="btn btn-secondary">Cancelar</a></div></form></div></div></div></div></div></div>
+<script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script src="https://cdn.datatables.net/1.11.4/js/jquery.dataTables.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="app.js"></script>
+
+</body></html>

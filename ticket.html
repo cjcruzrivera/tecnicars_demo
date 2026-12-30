@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEMO - Ticket</title>
+<link rel="shortcut icon" href="assets/images/tecnicars.ico">
+<link rel="stylesheet" href="assets/css/fontawesome-free/css/all.min.css">
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.datatables.net/1.11.4/css/jquery.dataTables.css">
+    <style>
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+
+            body {
+                padding: 0;
+                margin: 0;
+            }
+        }
+
+        .ticket-background {
+            width: 100%;
+            max-width: 30%;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .ticket-background img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .matricula {
+            position: absolute;
+            top: 31%;
+            left: 18%;
+            transform: translateX(-50%);
+            font-size: 12px;
+            color: black;
+        }
+
+        .operario {
+            position: absolute;
+            top: 31%;
+            left: 80%;
+            transform: translateX(-50%);
+            font-size: 12px;
+            color: black;
+            white-space: nowrap;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .fecha {
+            position: absolute;
+            top: 22%;
+            left: 80%;
+            transform: translateX(-50%);
+            font-size: 12px;
+            color: black;
+            white-space: nowrap;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .ticket-background {
+                max-width: 80%;
+            }
+
+            .matricula, .operario {
+                top: 30.5%;
+            }
+
+            .fecha {
+                top: 21.5%;
+            }
+        }
+
+        .detalle-row {
+            position: absolute;
+            top: 40%;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 10%;
+        }
+
+        .detalle-col {
+            width: 33%;
+            font-size: 12px;
+            color: black;
+            text-align: center;
+        }
+
+        .detalle-col:nth-child(1) {
+            transform: translateX(-15%);
+            width: 20%;
+        }
+
+        .detalle-col:nth-child(2) {
+            transform: translateX(9%);
+            width: 45%;
+            text-align: center;
+            padding-right: 10px;
+        }
+
+        .detalle-col:nth-child(3) {
+            width: 32%;
+        }
+
+        .detalle-row.totales {
+            top: 76%;
+        }
+
+        .total {
+            position: absolute;
+            top: 84%;
+            right: 10%;
+            font-size: 12px;
+            color: black;
+            text-align: center;
+        }
+
+        .hora-entrega {
+            position: absolute;
+            top: 88.5%;
+            right: 16%;
+            font-size: 14px;
+            font-weight: bold;
+            color: black;
+            text-align: center;
+        }
+    </style>
+</head><body>
+<div class="container mt-5"><div class="mb-3 no-print"><a href="ventas.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Ventas</a> <button onclick="window.print()" class="btn btn-primary"><i class="fas fa-print"></i> Imprimir Ticket</button></div>
+<div class="ticket-background"><img src="assets/images/ticket.jpg" alt="Ticket"><div class="matricula">1234 KLM</div><div class="operario">Laura Martínez</div><div class="fecha" id="hoy"></div>
+<div class="detalle-row"><div class="detalle-col">1</div><div class="detalle-col">Lavado completo</div><div class="detalle-col">25.00 &euro;</div></div>
+<div class="detalle-row totales"><div class="detalle-col">0.00 &euro;</div><div class="detalle-col">20.66 &euro;</div><div class="detalle-col">4.34 &euro;</div></div>
+<div class="total">25.00 &euro;</div><div class="hora-entrega">13:30</div></div></div>
+<script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script src="https://cdn.datatables.net/1.11.4/js/jquery.dataTables.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="app.js"></script>
+
+</body></html>
